@@ -15,6 +15,7 @@ export default function Home() {
   const [game, setGame] = useState<string>('')
   const [player, setPlayer] = useState<string>('')
   const [score, setScore] = useState<string>('')
+  //cotoh ya say
 
   useEffect(() => {
     if (typeof window !== 'undefined') {
